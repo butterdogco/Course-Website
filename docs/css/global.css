@@ -4,14 +4,16 @@
   --primary-color: #469fff;
   --secondary-color: #6c757d;
   --success-color: #28a745;
+  --warning-color: #ddaa11;
   --danger-color: #dc3545;
-  --warning-color: #ffc107;
   
   --background-color: #f8f9fa;
   --text-color: #212529;
+  --text-color-light: #fff;
   --seperator-color: #c9cdd1;
 
   --element-padding: 0.5rem;
+  --element-padding-sm: 0.35rem;
   --element-margin: 0.5rem;
   --border-radius: 0.25rem;
   --box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.2);

@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+  height: 100vh;
+  overflow: hidden;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto 1fr;
+}
+
+/* Element defaults */
+
+nav,
+main {
+  padding: var(--element-padding);
+}
+
+button,
+input {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button {
+  padding: var(--element-padding);
+  margin: var(--element-margin);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  border: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+  transition-property: box-shadow, filter;
+  margin: 0;
+
+  &.icon-only {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &.primary {
+    background-color: var(--primary-color);
+    color: var(--text-color-light);
+  }
+
+  &.secondary {
+    background-color: var(--secondary-color);
+    color: var(--text-color-light);
+  }
+
+  &:hover:not(:disabled) {
+    box-shadow: var(--box-shadow-lg);
+    filter: brightness(1.1);
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+hr {
+  border: none;
+  border-top: 2px solid var(--seperator-color);
+  width: 100%;
+}
+
+.text-success {
+  color: var(--success-color);
+}
+
+.text-warning {
+  color: var(--warning-color);
+}
+
+.text-danger {
+  color: var(--danger-color);
+}
+
+/* Elements */
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--primary-color);
+  color: var(--text-color-light);
+  padding: var(--element-padding);
+  box-shadow: var(--box-shadow);
+
+  .nav-button {
+    padding: var(--element-padding-sm);
+
+    img {
+      width: 32px;
+      height: 32px;
+    }
+  }
+}
+
+/* Pages */
+
+.page {
+  &:not(.active) {
+    display: none;
+  }
+
+  &.home {
+    .pages-container {
+      margin-top: var(--element-margin);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, 150px);
+      grid-gap: 1rem;
+
+      .page-button {
+        text-align: left;
+
+        img {
+          width: 32px;
+          height: 32px;
+        }
+      }
+    }
+  }
+}

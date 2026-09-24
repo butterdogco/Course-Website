@@ -2,19 +2,72 @@
 <html lang="en">
 
 <head>
-  <title>CAD</title>
-  <style>
-    html,
-    body {
-      font-family: sans-serif;
-      color: #eee;
-      background-color: #000;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[WEBSITE NAME]</title>
+  <link rel="stylesheet" href="./css/global.css">
+  <link rel="stylesheet" href="./css/app.css">
 </head>
 
 <body>
-  <h1>HELLO</h1>
+  <nav>
+    <button class="nav-button primary icon-only" id="page-return-button" aria-label="Return to previous page"
+      title="Return to previous page">
+      <img src="./img/action-return.png">
+    </button>
+  </nav>
+
+  <hr>
+
+  <main>
+    <section class="page home active" id="page-home">
+      <h2>Welcome to [WEBSITE NAME]</h2>
+      <p>Select a category to get started.</p>
+
+      <div class="pages-container">
+        <button class="secondary page-button" data-target="tooltips">
+          <h3>Tooltips</h3>
+          <p>Learn how to use tools on Onshape</p>
+          <img src="./img/action-start.png">
+        </button>
+        <button class="secondary page-button" data-target="projects">
+          <h3>Projects</h3>
+          <p>Find project ideas</p>
+          <img src="./img/action-start.png">
+        </button>
+      </div>
+    </section>
+
+    <section class="page tooltips" id="page-tooltips">
+      <h2>Tooltips</h2>
+      <p>Learn how to use tools on Onshape. Select a tool to learn how to use it.</p>
+
+      <div class="tools">
+
+      </div>
+    </section>
+
+    <section class="page projects" id="page-projects">
+      <h2>Projects</h2>
+      <p>Find project ideas categorized by difficulty. Select a project to view its tutorial.</p>
+
+      <div class="projects-container">
+        <div class="projects-list">
+          <h3 class="text-success">Easy</h3>
+        </div>
+
+        <div class="projects-list">
+          <h3 class="text-warning">Medium</h3>
+        </div>
+
+        <div class="projects-list">
+          <h3 class="text-danger">Hard</h3>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./js/app.js" type="module"></script>
 </body>
 
 </html>
