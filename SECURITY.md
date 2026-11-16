@@ -3,6 +3,6 @@ ButterDogCo's software security is a high priority, all of our websites and soft
 
 ## Reporting a Vulnerability
 
-If you believe you have found a vulnerability in any of our services, please report it to keegan@butterdogco.com. We ask that you include as much information as possible when reporting the vulnerability to us.
+If you believe you have found a vulnerability in any of our services, please report it to [security@butterdogco.com](mailto:security@butterdogco.com). We ask that you include as much information as possible when reporting the vulnerability to us.
 
 Thank you for helping us keeping ButterDogCo safe.
