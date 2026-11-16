@@ -118,7 +118,7 @@ nav {
     .pages-container {
       margin-top: var(--element-margin);
       display: grid;
-      grid-template-columns: repeat(auto-fit, 150px);
+      grid-template-columns: repeat(auto-fit, 250px);
       grid-gap: 1rem;
 
       .page-button {

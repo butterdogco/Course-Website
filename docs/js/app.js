@@ -16,11 +16,11 @@ class Page {
   }
 
   // Unused
-  // getId() {
+  // get id() {
   //   return this.id;
   // }
 
-  setActive(active) {
+  set active(active) {
     const pageElement = this.pageElement;
     if (!pageElement) {
       console.warn(`Page element with id "page-${this.id}" not found.`);
@@ -31,7 +31,7 @@ class Page {
   }
 
   // Unused
-  // getPageElement() {
+  // get pageElement() {
   //   return this.pageElement;
   // }
 }
@@ -41,7 +41,7 @@ class Page {
 */
 
 const ROOT_PAGE_ID = 'home';
-const WEBSITE_NAME = '[WEBSITE NAME]'; // TODO: Replace with actual website name
+const WEBSITE_NAME = 'CAD Course Website'; // TODO: Replace with actual website name
 
 /*
   DOM Elements
@@ -79,7 +79,7 @@ function setActivePage(id) {
   }
 
   for (const [pageId, page] of pages) {
-    page.setActive(pageId === id);
+    page.active = pageId === id;
   }
 
   // Update state
@@ -88,7 +88,11 @@ function setActivePage(id) {
 
   // Update page query parameter
   const url = new URL(window.location);
-  url.searchParams.set('page', id);
+  if (activePageId === ROOT_PAGE_ID) {
+    url.searchParams.delete('page');
+  } else {
+    url.searchParams.set('page', id);
+  }
   window.history.pushState({}, '', url);
 
   // Update document title
@@ -142,6 +146,7 @@ function initializePageButtons() {
 addPage(ROOT_PAGE_ID, 'Home');
 addPage('tooltips', 'Tooltips');
 addPage('projects', 'Projects');
+addPage('help', 'FAQ / Help');
 
 initializePageButtons();
 

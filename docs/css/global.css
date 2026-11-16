@@ -12,15 +12,15 @@
   --text-color-light: #fff;
   --seperator-color: #c9cdd1;
 
-  --element-padding: 0.5rem;
-  --element-padding-sm: 0.35rem;
-  --element-margin: 0.5rem;
-  --border-radius: 0.25rem;
-  --box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.2);
-  --box-shadow-lg: 0 0.25rem 1rem rgba(0, 0, 0, 0.3);
+  --element-padding: 1.25rem;
+  --element-padding-sm: 0.5rem;
+  --element-margin: 1rem;
+  --border-radius: 0.5rem;
+  --box-shadow: 0 0.25rem 0.25rem rgba(0, 0, 0, 0.2);
+  --box-shadow-lg: 0 0.5rem 1rem rgba(0, 0, 0, 0.3);
 
   --font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
-  --font-size: 1rem;
-  --font-size-lg: 1.25rem;
-  --font-size-sm: 0.875rem;
+  --font-size: 1.2rem;
+  --font-size-lg: 1.5rem;
+  --font-size-sm: 1rem;
 }
