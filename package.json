@@ -1,0 +1,23 @@
+{
+  "name": "course-website",
+  "version": "1.0.0",
+  "description": "Source code for the CAD Course website. Learn more about us [here](./ABOUT_US.md).",
+  "homepage": "https://github.com/butterdogco/Course-Website#readme",
+  "bugs": {
+    "url": "https://github.com/butterdogco/Course-Website/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/butterdogco/Course-Website.git"
+  },
+  "license": "Apache-2.0",
+  "author": "cad-devs@butterdogco",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node dev_server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
